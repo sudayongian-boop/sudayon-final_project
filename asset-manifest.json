@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/sudayon-final_project/static/css/main.d925e964.css",
+    "main.js": "/sudayon-final_project/static/js/main.646ddc79.js",
+    "index.html": "/sudayon-final_project/index.html",
+    "main.d925e964.css.map": "/sudayon-final_project/static/css/main.d925e964.css.map",
+    "main.646ddc79.js.map": "/sudayon-final_project/static/js/main.646ddc79.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d925e964.css",
+    "static/js/main.646ddc79.js"
+  ]
+}
